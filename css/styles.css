@@ -1,0 +1,214 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #da5d5d;
+    color: #ffffff;
+}
+
+h1, h2, h3 {
+    margin: 0.5em 0;
+}
+
+/* ======== HEADER ======== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00c3ff;
+    padding: 1rem 2rem;
+}
+
+.header__logo-img {
+    width: 50px;          /* Tamaño fijo */
+    height: 50px;         /* Mantiene proporción cuadrada */
+    object-fit: contain;  /* Ajusta la imagen sin deformar */
+}
+
+.nav__list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: #000000;
+    transition: color 0.3s;
+}
+
+.nav__link:hover {
+    color: #00ffea;
+}
+
+.header__cta {
+    background-color: #0064fa;
+    color: #020202;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* ======== HERO ======== */
+.hero {
+    text-align: center;
+    background: url('https://cdn.cloudflare.steamstatic.com/apps/dota2/images/blog/play/dota_heroes.jpg') no-repeat center/cover;
+    padding: 6rem 2rem;
+}
+
+.hero__title {
+    font-size: 2rem;
+}
+
+.hero__subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.hero__button {
+    background-color: #0026ff;
+    color: #000;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ======== FEATURES ======== */
+.features {
+    text-align: center;
+    padding: 3rem 1rem;
+    background-color: #121212;
+}
+
+.features__grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.feature-card {
+    background-color: #ff00dd;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.feature-card--main {
+    border: 2px solid #105a07;
+}
+
+.feature-card__icon {
+    width: 60px;
+}
+
+.feature-card__title {
+    color: #35fdfd;
+}
+
+/* ======== TESTIMONIALS ======== */
+.testimonials {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.testimonials__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.testimonial {
+    background-color: #986aaa;
+    padding: 1rem;
+    border-radius: 8px;
+    width: 250px;
+}
+
+.testimonial--highlight {
+    background-color: #ff0062;
+    border: 2px solid #000000;
+}
+
+.testimonial__avatar {
+    border-radius: 50%;
+}
+
+/* ======== PRICING ======== */
+.pricing {
+    padding: 3rem 1rem;
+    text-align: center;
+    background-color: #0051ff;
+}
+
+.pricing__plans {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.plan {
+    background-color: #b2da00;
+    padding: 1rem;
+    width: 220px;
+    border-radius: 8px;
+    
+}
+
+.plan--highlight {
+    border: 2px solid #00ff0d;
+}
+
+.plan__button {
+    background-color: #fdd835;
+    color: #000;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    
+}
+
+/* ======== CONTACT ======== */
+.contact {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    width: 80%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.contact__input, .contact__textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+.contact__button {
+    background-color: #fdd835;
+    color: #000;
+    border: none;
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+}
+
+/* ======== FOOTER ======== */
+.footer {
+    background-color: #41042e;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.footer__link {
+    color: #fdd835;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
